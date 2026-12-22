@@ -1,0 +1,8 @@
+# dsh-bilingual-plus bundle patch.
+#
+# Insert exactly one row into the profile's entry list. `name` must be the bare
+# package name: the Web client scan resolves it, reads `dsh.client`, and loads
+# `./client`.
+- insert:
+    - id: dsh-bilingual-plus
+      name: dsh-bilingual-plus

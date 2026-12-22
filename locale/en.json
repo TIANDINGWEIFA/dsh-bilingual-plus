@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "title": "Bilingual replies",
+    "description": "Folds a translation under every reply paragraph, heading, list, quote and table; click the summary row to expand. Five display modes, expand/collapse-all with a selectable scope (session / current message / visible area), and per-session on/off. Use it from Settings → Bilingual or the composer toolbar (this chat on/off, mode, expand all). Translation runs on the app's current model route first and falls back to the free Bing/Google engines; the optional question translation is off by default and display-only. Keys, emails and phone numbers are replaced by placeholders before anything is sent. Cache and diagnostics live under ~/.dsh. Turning global takeover off releases the assistant renderer so other plugins can render; it cannot run alongside another plugin that takes over the same assistant renderer. Requires DSH 0.3.x.",
+    "detail": "docs/DETAIL.md"
+  },
+  "settings": {
+    "section": "Bilingual",
+    "mode": "Display mode",
+    "expandAll": "Expand all translations",
+    "collapseAll": "Collapse all translations"
+  }
+}

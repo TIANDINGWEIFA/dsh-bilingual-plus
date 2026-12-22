@@ -1,0 +1,72 @@
+{
+  "name": "dsh-bilingual-plus",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Paragraph-by-paragraph bilingual replies for DeepSeek Harness: folded translation under every text unit, five display modes, model-route translation with free Bing/Google fallback, optional question translation, redaction and caching.",
+  "author": "TIANDINGWEIFA",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TIANDINGWEIFA/dsh-bilingual-plus.git"
+  },
+  "homepage": "https://github.com/TIANDINGWEIFA/dsh-bilingual-plus#readme",
+  "bugs": {
+    "url": "https://github.com/TIANDINGWEIFA/dsh-bilingual-plus/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "bilingual",
+    "translation",
+    "translate",
+    "i18n",
+    "redaction"
+  ],
+  "license": "MIT",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [],
+      "external": [
+        "@deepseek-ai/dsh-client-ui-primitives"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/units.test.mjs test/conflicts.test.mjs test/redact.test.mjs test/chain.test.mjs test/plan.test.mjs test/languages.test.mjs",
+    "selftest": "node scripts/selftest.mjs",
+    "check": "node scripts/check.mjs"
+  }
+}
