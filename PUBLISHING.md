@@ -1,5 +1,6 @@
 # 发布与提交指南（dsh-bilingual-plus）
 
+> 当前状态（2026-12-22）：GitHub 仓库已推送（main + tag `v0.1.0`），市场 PR <https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/25485> 已开（open）；**npm 发布暂缓**（用户决定，不想再配置 npm token）。发布工作流 `.github/workflows/publish.yml` 已保留，日后恢复只需加 `NPM_TOKEN` secret 并触发即可。
 > 维护者：**TIANDINGWEIFA**；仓库：<https://github.com/TIANDINGWEIFA/dsh-bilingual-plus>（`package.json` 已填 repository/homepage/bugs）。
 > 本文件是操作清单，未包含在 npm 包内。
 

@@ -18,6 +18,16 @@ DeepSeek Harness 的逐段双语插件（以 `dsh-bilingual` 为参考底座重�
 - 缓存：宿主 LRU 2000 · TTL 30 天 · 落盘 `~/.dsh/dsh-bilingual-plus-cache.json`；key 含 target/路由/角色/文本；设置变更时客户端译文表同步失效。
 - 冲突检测：宿主 `/conflicts` 识别 `dsh-bilingual`、`dsh-think-translate`、`dsh-prompt-translation`、官方 CoT（只记录日志，不自动禁用，界面不弹横幅）。
 
+## 安装
+
+- **从 GitHub 源码**（当前可用的公开渠道；npm 尚未发布）：
+  ```sh
+  dsh plugin --profile desktop add github:TIANDINGWEIFA/dsh-bilingual-plus
+  ```
+  或直接使用源码目录开发安装（见下）。
+- **插件市场**：已向 `awesome-dsh-plugin` 提交收录 PR（等待审核/CI）。
+- **npm**：尚未发布（2026-12-22 决定暂缓；发布工作流已保留在 `.github/workflows/publish.yml`）。
+
 ## 安装（本地开发）
 
 ```sh
